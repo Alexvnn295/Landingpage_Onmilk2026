@@ -1,0 +1,203 @@
+{
+  "productOverview": {
+    "title": "OnMilk – MIII RMS Gateway",
+    "subtitle": "Hệ thống IoT tiên tiến giám sát ngành công nghiệp sữa",
+    "version": "Phiên bản 2.0 | Tháng 3, 2026",
+    "description": "OnMilk là hệ thống truyền thông tiên tiến kết nối bo mạch chính MIII với bảng điều khiển giám sát trên đám mây thông qua giao thức RS485 và Ethernet. Được thiết kế đặc biệt để giám sát bồn làm lạnh sữa và môi trường nông nghiệp công nghiệp, OnMilk đảm bảo tính toàn vẹn của việc lưu trữ sữa thông qua khả năng xử lý dữ liệu mạnh mẽ."
+  },
+  "keyMetrics": [
+    {
+      "value": "480+",
+      "label": "Đơn vị đã triển khai thực tế"
+    },
+    {
+      "value": "24/7",
+      "label": "Giám sát thời gian thực"
+    },
+    {
+      "value": "15 phút",
+      "label": "Chu kỳ ghi dữ liệu"
+    },
+    {
+      "value": "100%",
+      "label": "Độ chính xác dữ liệu"
+    }
+  ],
+  "highlightedFeatures": [
+    {
+      "icon": "Thermometer",
+      "title": "Giám sát nhiệt độ thời gian thực",
+      "description": "Cập nhật dữ liệu mỗi 15 phút, cảnh báo ngay khi nhiệt độ vượt ngưỡng cho phép."
+    },
+    {
+      "icon": "Radio",
+      "title": "Kết nối RS485 + Ethernet",
+      "description": "Giao tiếp ổn định với bo mạch chính MIII, truyền dữ liệu liên tục lên đám mây không gián đoạn."
+    },
+    {
+      "icon": "Bell",
+      "title": "Cảnh báo thông minh",
+      "description": "Thông báo tức thì qua dashboard khi có lỗi máy nén, máy khuấy hoặc van bị lỗi."
+    },
+    {
+      "icon": "Database",
+      "title": "Lưu trữ & Phân tích lịch sử",
+      "description": "Toàn bộ lịch sử vận hành được lưu trữ và có thể truy xuất bất cứ lúc nào."
+    },
+    {
+      "icon": "Wrench",
+      "title": "Bảo trì dự đoán",
+      "description": "Hệ thống phân tích xu hướng để cảnh báo trước khi xảy ra sự cố."
+    },
+    {
+      "icon": "Globe",
+      "title": "Giám sát đa điểm",
+      "description": "Quản lý tập trung nhiều điểm thu gom từ một dashboard duy nhất."
+    }
+  ],
+  "benefits": [
+    {
+      "title": "Tiết kiệm chi phí vận hành",
+      "description": "Giảm đến 30% chi phí bảo trì nhờ cảnh báo sớm và xử lý sự cố từ xa, không cần cử kỹ thuật viên đến tận nơi."
+    },
+    {
+      "title": "Đảm bảo chất lượng sữa",
+      "description": "Theo dõi liên tục đảm bảo không có gián đoạn trong chuỗi lạnh, bảo vệ chất lượng sữa từ trang trại đến nhà máy."
+    },
+    {
+      "title": "Triển khai nhanh chóng",
+      "description": "Lắp đặt đơn giản, tích hợp trực tiếp với hệ thống MIII hiện có, không cần thay thế thiết bị cũ."
+    },
+    {
+      "title": "Dữ liệu minh bạch, truy xuất nguồn gốc",
+      "description": "Toàn bộ nhật ký hoạt động được ghi lại đầy đủ, hỗ trợ kiểm toán và tuân thủ quy định vệ sinh an toàn thực phẩm."
+    },
+    {
+      "title": "Hỗ trợ kỹ thuật 24/7",
+      "description": "Đội ngũ kỹ thuật OnIoT luôn sẵn sàng hỗ trợ mọi lúc, mọi nơi."
+    }
+  ],
+  "coreCapabilities": [
+    {
+      "title": "Giao tiếp trực tiếp",
+      "description": "Kết nối liền mạch với bo mạch chính MIII qua giao thức RS485."
+    },
+    {
+      "title": "Thu thập dữ liệu",
+      "description": "Tổng hợp nhiệt độ, sự kiện hệ thống và thông báo lỗi."
+    },
+    {
+      "title": "Truyền dữ liệu lên đám mây",
+      "description": "Gửi dữ liệu vận hành theo thời gian thực lên máy chủ đám mây qua Ethernet."
+    }
+  ],
+  "systemArchitecture": [
+    {
+      "step": 1,
+      "title": "Kết nối RS485",
+      "description": "Liên kết bảo mật tới bo mạch chính MIII với vỏ bảo vệ."
+    },
+    {
+      "step": 2,
+      "title": "Xử lý Gateway",
+      "description": "Thu thập dữ liệu, xử lý và chuyển đổi giao thức."
+    },
+    {
+      "step": 3,
+      "title": "Truyền Ethernet",
+      "description": "Truyền dữ liệu thời gian thực lên hạ tầng đám mây."
+    },
+    {
+      "step": 4,
+      "title": "Hiển thị Dashboard",
+      "description": "Giám sát trực tiếp và phân tích trực quan cho người vận hành."
+    }
+  ],
+  "technicalSpecs": {
+    "connectivity": {
+      "title": "Kết nối",
+      "specs": [
+        "Giao thức RS485 cho phép kết nối dây đôi với khoảng cách lên đến 1.200m",
+        "Phù hợp cho môi trường trang trại và nhà máy quy mô lớn",
+        "Kết nối Ethernet để truyền dữ liệu lên đám mây"
+      ]
+    },
+    "monitoring": {
+      "title": "Giám sát",
+      "specs": [
+        "Chu kỳ ghi dữ liệu: Mỗi 15 phút",
+        "Giám sát: Liên tục 24/7",
+        "Độ chính xác: 100% toàn vẹn dữ liệu"
+      ]
+    },
+    "eventTracking": {
+      "title": "Theo dõi Sự Kiện",
+      "specs": [
+        "Sự kiện bắt đầu/dừng chu kỳ làm lạnh",
+        "Trạng thái máy nén và máy khuấy",
+        "Giám sát chương trình làm sạch",
+        "Xác minh vận hành van",
+        "Nhật ký nhiệt độ – chu kỳ 15 phút",
+        "Thông báo lỗi và cảnh báo"
+      ]
+    }
+  },
+  "hardwareVersions": [
+    {
+      "version": "Phiên bản 1",
+      "design": "Thiết kế nhỏ gọn, cấp công nghiệp, được tối ưu hóa cho môi trường nông nghiệp khắc nghiệt",
+      "suitable": "Phù hợp: Môi trường trang trại nhỏ và vừa",
+      "features": [
+        "Thiết kế công nghiệp tinh chỉnh",
+        "Cổng giao tiếp RS485",
+        "Dễ dàng lắp đặt tại hiện trường",
+        "Vỏ bảo vệ chắc chắn"
+      ]
+    },
+    {
+      "version": "Phiên bản 2",
+      "design": "Kết nối nâng cao và khả năng xử lý được cải thiện",
+      "suitable": "Phù hợp: Nhà máy chế biến sữa quy mô lớn, yêu cầu bảo trì định kỳ",
+      "features": [
+        "Kết nối Ethernet",
+        "Bảo trì thuận tiện hơn",
+        "Khả năng xử lý nâng cao"
+      ]
+    }
+  ],
+  "deploymentInfo": {
+    "title": "Lắp đặt Thực Tế",
+    "description": "OnMilk hiện đang được triển khai tại các điểm thu gom sữa trên khắp Hàn Quốc và Việt Nam, tích cực giám sát bồn làm lạnh và thiết bị chế biến nhằm đảm bảo tiêu chuẩn sản xuất sữa cao nhất.",
+    "locations": [
+      {
+        "region": "Hàn Quốc",
+        "count": "Hơn 180 điểm thu gom sữa tại các tỉnh phía Nam và Trung"
+      },
+      {
+        "region": "Việt Nam",
+        "count": "Triển khai tại các trang trại lớn thuộc hệ thống FCV và đối tác"
+      },
+      {
+        "region": "Tăng trưởng",
+        "count": "Mở rộng thêm 50+ điểm mới trong năm 2026"
+      }
+    ]
+  },
+  "customers": [
+    {
+      "name": "FCV",
+      "quantity": "80++ đơn vị",
+      "version": "Phiên bản 1"
+    },
+    {
+      "name": "AgriRobotech",
+      "quantity": "100++ đơn vị",
+      "version": "Phiên bản 1 & 2"
+    },
+    {
+      "name": "Others",
+      "quantity": "300++ đơn vị",
+      "version": "Nhiều loại"
+    }
+  ]
+}

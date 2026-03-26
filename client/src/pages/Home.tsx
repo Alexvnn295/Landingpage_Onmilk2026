@@ -2,6 +2,7 @@ import CategorySidebar from "@/components/CategorySidebar";
 import QACard from "@/components/QACard";
 import SearchHeader from "@/components/SearchHeader";
 import { useEffect, useMemo, useState } from "react";
+import { useLocation } from "wouter";
 
 interface Category {
   id: string;
@@ -33,6 +34,7 @@ export default function Home() {
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(true);
+  const [, setLocation] = useLocation();
 
   // Load Q&A data from JSON
   useEffect(() => {
@@ -145,6 +147,12 @@ export default function Home() {
               <p className="font-sans text-sm text-gray-600">
                 Giải pháp IoT tiên tiến giám sát ngành công nghiệp sữa
               </p>
+              <button
+                onClick={() => setLocation("/product")}
+                className="mt-4 font-sans text-sm text-primary hover:text-primary/80 font-semibold transition-colors"
+              >
+                → Xem Thông Tin Sản Phẩm
+              </button>
             </div>
             <div>
               <h4 className="font-poppins font-semibold text-gray-900 mb-3">
