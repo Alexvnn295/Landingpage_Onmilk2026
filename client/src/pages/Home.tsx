@@ -1,4 +1,5 @@
 import CategorySidebar from "@/components/CategorySidebar";
+import ContactForm from "@/components/ContactForm";
 import QACard from "@/components/QACard";
 import SearchHeader from "@/components/SearchHeader";
 import { useEffect, useMemo, useState } from "react";
@@ -136,8 +137,13 @@ export default function Home() {
         </main>
       </div>
 
+      {/* Contact Form Section */}
+      <section className="border-t border-border bg-secondary/50">
+        <ContactForm />
+      </section>
+
       {/* Footer */}
-      <footer className="border-t border-border bg-sidebar mt-12">
+      <footer className="border-t border-border bg-sidebar">
         <div className="container py-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
             <div>

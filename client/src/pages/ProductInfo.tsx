@@ -1,3 +1,4 @@
+import ContactForm from "@/components/ContactForm";
 import ProductDetails from "@/components/ProductDetails";
 import ProductOverview from "@/components/ProductOverview";
 import { useEffect, useState } from "react";
@@ -62,6 +63,11 @@ export default function ProductInfo() {
 
       {/* Product Details */}
       <ProductDetails productInfo={productInfo} />
+
+      {/* Contact Form Section */}
+      <section className="border-t border-border bg-secondary/50">
+        <ContactForm />
+      </section>
 
       {/* Footer */}
       <footer className="border-t border-border bg-sidebar">
