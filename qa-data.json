@@ -1,0 +1,102 @@
+{
+  "categories": [
+    {
+      "id": "business",
+      "name": "Giá Trị Kinh Doanh & Lợi Ích",
+      "description": "Dành cho Chủ trang trại/Quản lý nhà máy",
+      "icon": "TrendingUp"
+    },
+    {
+      "id": "technical",
+      "name": "Tính Năng Kỹ Thuật & Tích Hợp",
+      "description": "Dành cho Bộ phận Kỹ thuật/IT",
+      "icon": "Cpu"
+    },
+    {
+      "id": "operations",
+      "name": "Vận Hành & Cảnh Báo",
+      "description": "Dành cho Người vận hành trực tiếp",
+      "icon": "Zap"
+    },
+    {
+      "id": "deployment",
+      "name": "Triển Khai & Hỗ Trợ",
+      "description": "Dành cho Đối tác/Đại lý",
+      "icon": "Wrench"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "category": "business",
+      "question": "Tại sao tôi nên đầu tư vào hệ thống OnMilk thay vì kiểm tra thủ công như hiện tại?",
+      "answer": "Việc kiểm tra thủ công thường không liên tục và dễ xảy ra sai sót con người. OnMilk mang lại 3 giá trị cốt lõi:\n\n1. **Đảm bảo chất lượng sữa 100%:** Giám sát nhiệt độ 24/7, loại bỏ rủi ro sữa hỏng do sự cố thiết bị mà không biết.\n\n2. **Tiết kiệm 30% chi phí vận hành:** Nhờ tính năng hỗ trợ từ xa, bạn không cần tốn chi phí cử kỹ thuật viên đến tận nơi cho những lỗi nhỏ.\n\n3. **Minh bạch dữ liệu:** Toàn bộ lịch sử được ghi lại tự động, giúp bạn dễ dàng chứng minh chất lượng với các đơn vị thu mua hoặc cơ quan kiểm định."
+    },
+    {
+      "id": "q2",
+      "category": "business",
+      "question": "OnMilk đã được triển khai thực tế ở đâu chưa? Độ tin cậy thế nào?",
+      "answer": "OnMilk là giải pháp hàng đầu tại thị trường Hàn Quốc và Việt Nam với hơn **480 đơn vị** đã triển khai thành công. Tại Việt Nam, các đối tác lớn như **FCV (FrieslandCampina)** đã tin dùng với hơn 80 thiết bị, và **AgriRobotech** với hơn 100 thiết bị. Hệ thống đảm bảo độ chính xác dữ liệu tuyệt đối và hoạt động ổn định trong môi trường nông nghiệp khắc nghiệt."
+    },
+    {
+      "id": "q3",
+      "category": "business",
+      "question": "Chi phí đầu tư bao lâu thì thu hồi vốn (ROI)?",
+      "answer": "Thông thường, khách hàng có thể thu hồi vốn trong vòng 6-12 tháng nhờ việc giảm thiểu rủi ro đổ bỏ sữa do hỏng hóc (một bồn sữa hỏng có giá trị rất lớn) và cắt giảm chi phí bảo trì định kỳ nhờ hệ thống cảnh báo sớm."
+    },
+    {
+      "id": "q4",
+      "category": "technical",
+      "question": "Hệ thống OnMilk kết nối với thiết bị hiện tại của tôi như thế nào?",
+      "answer": "OnMilk được thiết kế để tích hợp trực tiếp với **bo mạch chính MIII** hiện có thông qua giao thức **RS485**. Nó đóng vai trò là một Gateway (cổng kết nối) thu thập dữ liệu từ bo mạch và truyền lên đám mây qua cổng **Ethernet**. Bạn không cần phải thay thế các thiết bị làm lạnh cũ."
+    },
+    {
+      "id": "q5",
+      "category": "technical",
+      "question": "Nếu mất kết nối internet, dữ liệu có bị mất không?",
+      "answer": "Hệ thống có cơ chế lưu trữ đệm tại chỗ. Tuy nhiên, OnMilk được tối ưu hóa để truyền dữ liệu liên tục. Chu kỳ ghi dữ liệu là mỗi **15 phút/lần**, đảm bảo bạn luôn có cái nhìn chi tiết về biểu đồ nhiệt độ và trạng thái vận hành của máy nén, máy khuấy."
+    },
+    {
+      "id": "q6",
+      "category": "technical",
+      "question": "Khoảng cách kết nối tối đa giữa Gateway và bo mạch là bao nhiêu?",
+      "answer": "Sử dụng giao thức RS485 với dây đôi, khoảng cách kết nối có thể lên đến **1.200 mét**. Điều này rất phù hợp cho các trang trại quy mô lớn hoặc các nhà máy có bồn chứa đặt xa trung tâm điều khiển."
+    },
+    {
+      "id": "q7",
+      "category": "operations",
+      "question": "Hệ thống sẽ cảnh báo cho tôi bằng cách nào khi có sự cố?",
+      "answer": "OnMilk có hệ thống **Cảnh báo thông minh**. Khi nhiệt độ vượt ngưỡng hoặc có lỗi thiết bị (lỗi máy nén, máy khuấy, van...), thông báo sẽ hiển thị tức thì trên Dashboard giám sát. Điều này giúp người vận hành xử lý ngay lập tức trước khi chất lượng sữa bị ảnh hưởng."
+    },
+    {
+      "id": "q8",
+      "category": "operations",
+      "question": "Tôi có thể theo dõi nhiều điểm thu gom sữa cùng lúc không?",
+      "answer": "Hoàn toàn được. Dashboard của OnMilk hỗ trợ **Giám sát đa điểm**. Bạn có thể quản lý tập trung hàng chục, hàng trăm điểm thu gom từ một màn hình duy nhất, giúp tối ưu hóa công tác quản lý chuỗi cung ứng."
+    },
+    {
+      "id": "q9",
+      "category": "operations",
+      "question": "Hệ thống ghi lại những loại sự kiện nào?",
+      "answer": "OnMilk ghi lại toàn diện mọi hoạt động:\n\n- Chu kỳ bắt đầu/dừng làm lạnh\n- Trạng thái hoạt động của máy nén và máy khuấy\n- Chương trình làm sạch bồn\n- Xác minh vận hành van\n- Nhật ký nhiệt độ chi tiết mỗi 15 phút"
+    },
+    {
+      "id": "q10",
+      "category": "deployment",
+      "question": "Thời gian lắp đặt một bộ OnMilk mất bao lâu?",
+      "answer": "Việc lắp đặt cực kỳ đơn giản và nhanh chóng vì hệ thống đã được thiết kế \"Plug & Play\" cho dòng MIII. Thông thường, một kỹ thuật viên chỉ mất khoảng **30-60 phút** để hoàn tất việc đấu dây và cấu hình kết nối."
+    },
+    {
+      "id": "q11",
+      "category": "deployment",
+      "question": "Có bao nhiêu phiên bản phần cứng để lựa chọn?",
+      "answer": "Chúng tôi có 2 phiên bản chính:\n\n- **Phiên bản 1:** Thiết kế nhỏ gọn, tối ưu cho trang trại vừa và nhỏ.\n- **Phiên bản 2:** Nâng cao khả năng kết nối và xử lý, phù hợp cho các nhà máy chế biến quy mô lớn yêu cầu bảo trì định kỳ cao."
+    },
+    {
+      "id": "q12",
+      "category": "deployment",
+      "question": "Chính sách hỗ trợ kỹ thuật sau bán hàng như thế nào?",
+      "answer": "Đội ngũ kỹ thuật của OnIoT luôn sẵn sàng hỗ trợ **24/7**. Nhờ khả năng truy cập từ xa của hệ thống, chúng tôi có thể chẩn đoán và hướng dẫn xử lý lỗi trực tuyến cho khách hàng trong phần lớn các trường hợp, giúp giảm thiểu tối đa thời gian dừng máy."
+    }
+  ]
+}
