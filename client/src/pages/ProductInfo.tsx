@@ -1,4 +1,5 @@
 import ContactForm from "@/components/ContactForm";
+import Header from "@/components/Header";
 import ProductDetails from "@/components/ProductDetails";
 import ProductOverview from "@/components/ProductOverview";
 import { useEffect, useState } from "react";
@@ -42,21 +43,7 @@ export default function ProductInfo() {
 
   return (
     <div className="min-h-screen bg-background">
-      {/* Navigation */}
-      <header className="border-b border-border sticky top-0 z-50 bg-background">
-        <div className="container py-4 flex items-center justify-between">
-          <button
-            onClick={() => setLocation("/")}
-            className="font-poppins font-bold text-lg text-primary hover:text-primary/80 transition-colors"
-          >
-            ← Quay lại Q&A
-          </button>
-          <h1 className="font-poppins font-bold text-lg text-foreground">
-            Thông Tin Sản Phẩm
-          </h1>
-          <div className="w-24"></div>
-        </div>
-      </header>
+      <Header />
 
       {/* Product Overview */}
       <ProductOverview productInfo={productInfo} />
@@ -65,7 +52,7 @@ export default function ProductInfo() {
       <ProductDetails productInfo={productInfo} />
 
       {/* Contact Form Section */}
-      <section className="border-t border-border bg-secondary/50">
+      <section id="contact-form" className="border-t border-border bg-secondary/50">
         <ContactForm />
       </section>
 

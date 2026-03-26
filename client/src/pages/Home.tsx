@@ -1,5 +1,7 @@
 import CategorySidebar from "@/components/CategorySidebar";
 import ContactForm from "@/components/ContactForm";
+import Header from "@/components/Header";
+import HeroBanner from "@/components/HeroBanner";
 import QACard from "@/components/QACard";
 import SearchHeader from "@/components/SearchHeader";
 import { useEffect, useMemo, useState } from "react";
@@ -94,6 +96,8 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-background">
+      <Header />
+      <HeroBanner />
       <SearchHeader
         searchTerm={searchTerm}
         onSearchChange={setSearchTerm}
@@ -138,7 +142,7 @@ export default function Home() {
       </div>
 
       {/* Contact Form Section */}
-      <section className="border-t border-border bg-secondary/50">
+      <section id="contact-form" className="border-t border-border bg-secondary/50">
         <ContactForm />
       </section>
 
