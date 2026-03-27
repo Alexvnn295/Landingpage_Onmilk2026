@@ -2,6 +2,7 @@ import ContactForm from "@/components/ContactForm";
 import Header from "@/components/Header";
 import ProductDetails from "@/components/ProductDetails";
 import ProductOverview from "@/components/ProductOverview";
+import RMSSystemSection from "@/components/RMSSystemSection";
 import { useEffect, useState } from "react";
 import { useLocation } from "wouter";
 
@@ -50,6 +51,9 @@ export default function ProductInfo() {
 
       {/* Product Details */}
       <ProductDetails productInfo={productInfo} />
+
+      {/* RMS System Section */}
+      <RMSSystemSection />
 
       {/* Contact Form Section */}
       <section id="contact-form" className="border-t border-border bg-secondary/50">
