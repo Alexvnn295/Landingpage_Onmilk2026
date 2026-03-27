@@ -52,23 +52,36 @@ export default function ProductDetails({ productInfo }: ProductDetailsProps) {
           <h2 className="font-poppins font-bold text-3xl text-foreground mb-12">
             Kiến Trúc Hệ Thống
           </h2>
-          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-7 items-start gap-4">
             {systemArchitecture.map((item: any, idx: number) => (
-              <div key={idx} className="flex-1 flex flex-col items-center">
-                <div className="flex items-center justify-center h-16 w-16 rounded-full bg-primary text-white font-poppins font-bold text-xl mb-4">
-                  {item.step}
+              <>
+                <div key={`step-${idx}`} className="flex flex-col items-center text-center md:col-span-1">
+                  <div className="flex items-center justify-center h-16 w-16 rounded-full bg-primary text-white font-poppins font-bold text-xl mb-4 flex-shrink-0">
+                    {item.step}
+                  </div>
+                  <h3 className="font-poppins font-semibold text-foreground mb-2 min-h-[2rem] flex items-center">
+                    {item.title}
+                  </h3>
+                  <p className="font-sans text-sm text-gray-600">
+                    {item.description}
+                  </p>
                 </div>
-                <h3 className="font-poppins font-semibold text-foreground text-center mb-2">
-                  {item.title}
-                </h3>
-                <p className="font-sans text-sm text-gray-600 text-center">
-                  {item.description}
-                </p>
                 {idx < systemArchitecture.length - 1 && (
-                  <ChevronRight className="hidden md:block mt-6 text-gray-400 -ml-3" size={32} />
+                  <div key={`arrow-${idx}`} className="hidden md:flex items-center justify-center md:col-span-1 pt-5">
+                    <ChevronRight className="text-gray-400" size={32} />
+                  </div>
                 )}
-              </div>
+              </>
             ))}
+          </div>
+
+          {/* RMS Gateway Working Model Diagram */}
+          <div className="mt-12 flex justify-center">
+            <img
+              src="/RMS-GATEWAY-MODEL-1024x548.png"
+              alt="Working Model of RMS System - Sơ đồ kiến trúc hệ thống RMS Gateway"
+              className="w-full max-w-4xl h-auto rounded-lg shadow-lg border border-border"
+            />
           </div>
         </div>
       </section>

@@ -48,7 +48,7 @@ export default function HeroBanner() {
                 }}
                 className="flex items-center justify-center gap-2 border-2 border-primary text-primary hover:bg-primary/5 font-poppins font-semibold px-8 py-3 rounded-lg transition-all"
               >
-                Yêu Cầu Demo
+                Yêu Cầu Tư Vấn
               </button>
             </div>
 

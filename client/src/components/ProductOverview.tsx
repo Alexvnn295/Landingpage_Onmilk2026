@@ -23,19 +23,28 @@ export default function ProductOverview({ productInfo }: ProductOverviewProps) {
       {/* Hero Section */}
       <section className="border-b border-border">
         <div className="container py-12 lg:py-16">
-          <div className="max-w-3xl">
-            <p className="font-sans text-sm font-semibold text-accent mb-2">
-              {productOverview.version}
-            </p>
-            <h1 className="font-poppins font-bold text-4xl lg:text-5xl text-foreground mb-4">
-              {productOverview.title}
-            </h1>
-            <p className="font-sans text-lg text-gray-600 mb-6">
-              {productOverview.subtitle}
-            </p>
-            <p className="font-sans text-base text-gray-700 leading-relaxed">
-              {productOverview.description}
-            </p>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            <div>
+              <p className="font-sans text-sm font-semibold text-accent mb-2">
+                {productOverview.version}
+              </p>
+              <h1 className="font-poppins font-bold text-4xl lg:text-5xl text-foreground mb-4">
+                {productOverview.title}
+              </h1>
+              <p className="font-sans text-lg text-gray-600 mb-6">
+                {productOverview.subtitle}
+              </p>
+              <p className="font-sans text-base text-gray-700 leading-relaxed">
+                {productOverview.description}
+              </p>
+            </div>
+            <div className="flex items-center justify-center">
+              <img
+                src="/rms2-768x331.png"
+                alt="RMS Gateway - Thiết bị phần cứng OnMilk"
+                className="w-full h-auto rounded-lg shadow-lg"
+              />
+            </div>
           </div>
         </div>
       </section>

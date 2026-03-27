@@ -11,15 +11,42 @@ export default function Header() {
   const [location, setLocation] = useLocation();
 
   const navItems = [
-    { label: "Trang Chủ", href: "/" },
-    { label: "Sản Phẩm", href: "/product" },
-    { label: "Q&A", href: "/" },
+    { label: "Trang Chủ", href: "/", key: "home" },
+    { label: "Sản Phẩm", href: "/product", key: "product" },
+    { label: "Q&A", href: "/#qa", key: "qa" },
   ];
 
-  const isActive = (href: string) => {
-    if (href === "/" && location === "/") return true;
-    if (href === "/product" && location === "/product") return true;
+  const isActive = (href: string, key: string) => {
+    if (key === "home" && location === "/") return true;
+    if (key === "product" && location === "/product") return true;
     return false;
+  };
+
+  const handleNavClick = (item: typeof navItems[0]) => {
+    if (item.key === "qa") {
+      // If already on homepage, just scroll to Q&A section
+      if (location === "/") {
+        document.getElementById("qa-section")?.scrollIntoView({ behavior: "smooth" });
+      } else {
+        setLocation("/");
+        setTimeout(() => {
+          document.getElementById("qa-section")?.scrollIntoView({ behavior: "smooth" });
+        }, 300);
+      }
+    } else {
+      setLocation(item.href);
+    }
+  };
+
+  const handleCtaClick = () => {
+    if (location === "/product") {
+      document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" });
+    } else {
+      setLocation("/product");
+      setTimeout(() => {
+        document.getElementById("contact-form")?.scrollIntoView({ behavior: "smooth" });
+      }, 300);
+    }
   };
 
   return (
@@ -43,10 +70,10 @@ export default function Header() {
           <nav className="hidden md:flex items-center gap-8">
             {navItems.map((item) => (
               <button
-                key={item.href}
-                onClick={() => setLocation(item.href)}
+                key={item.key}
+                onClick={() => handleNavClick(item)}
                 className={`font-sans font-medium transition-colors ${
-                  isActive(item.href)
+                  isActive(item.href, item.key)
                     ? "text-primary border-b-2 border-primary pb-1"
                     : "text-gray-600 hover:text-foreground"
                 }`}
@@ -58,10 +85,10 @@ export default function Header() {
 
           {/* CTA Button */}
           <button
-            onClick={() => setLocation("/product")}
+            onClick={handleCtaClick}
             className="hidden sm:block bg-primary hover:bg-primary/90 text-white font-sans font-semibold px-6 py-2 rounded-lg transition-colors"
           >
-            Yêu Cầu Demo
+            Yêu Cầu Tư Vấn
           </button>
 
           {/* Mobile Menu Button */}
@@ -78,13 +105,13 @@ export default function Header() {
           <nav className="md:hidden mt-4 pb-4 space-y-3 border-t border-border pt-4">
             {navItems.map((item) => (
               <button
-                key={item.href}
+                key={item.key}
                 onClick={() => {
-                  setLocation(item.href);
+                  handleNavClick(item);
                   setIsMenuOpen(false);
                 }}
                 className={`block w-full text-left font-sans font-medium px-3 py-2 rounded-lg transition-colors ${
-                  isActive(item.href)
+                  isActive(item.href, item.key)
                     ? "bg-primary text-white"
                     : "text-gray-600 hover:bg-secondary"
                 }`}
@@ -94,12 +121,12 @@ export default function Header() {
             ))}
             <button
               onClick={() => {
-                setLocation("/product");
+                handleCtaClick();
                 setIsMenuOpen(false);
               }}
               className="w-full bg-primary hover:bg-primary/90 text-white font-sans font-semibold px-3 py-2 rounded-lg transition-colors mt-2"
             >
-              Yêu Cầu Demo
+              Yêu Cầu Tư Vấn
             </button>
           </nav>
         )}

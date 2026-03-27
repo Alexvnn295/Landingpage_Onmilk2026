@@ -76,9 +76,17 @@ export default function ProductInfo() {
               <h4 className="font-poppins font-semibold text-gray-900 mb-3">
                 Liên Hệ
               </h4>
-              <p className="font-sans text-sm text-gray-600">
-                Hỗ trợ 24/7 từ đội ngũ OnIoT
-              </p>
+              <div className="space-y-2">
+                <a href="mailto:info@oniot.vn" className="font-sans text-sm text-gray-600 hover:text-primary transition-colors flex items-center gap-2">
+                  ✉️ info@oniot.vn
+                </a>
+                <a href="tel:+842583888999" className="font-sans text-sm text-gray-600 hover:text-primary transition-colors flex items-center gap-2">
+                  📞 (+84) 258 3888 999
+                </a>
+                <p className="font-sans text-sm text-gray-600 flex items-center gap-2">
+                  📍 Nha Trang, Khánh Hòa
+                </p>
+              </div>
             </div>
             <div>
               <h4 className="font-poppins font-semibold text-gray-900 mb-3">
@@ -86,6 +94,9 @@ export default function ProductInfo() {
               </h4>
               <p className="font-sans text-sm text-gray-600">
                 © 2026 OnMilk - Powered by OnIoT
+              </p>
+              <p className="font-sans text-sm text-gray-500 mt-1">
+                Nhatrang Hitech Company, Ltd.
               </p>
             </div>
           </div>

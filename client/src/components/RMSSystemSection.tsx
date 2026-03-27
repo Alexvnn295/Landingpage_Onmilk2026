@@ -62,23 +62,36 @@ export default function RMSSystemSection() {
       title: "Datasheet MIII RMS GATEWAY v2",
       type: "PDF",
       icon: "📄",
+      downloadUrl: "/MIII RMS GATEWAY VERSION 2 - specs.pdf",
     },
     {
       title: "Hướng dẫn lắp đặt RMS Gateway v1",
       type: "PDF",
       icon: "📋",
+      downloadUrl: "/RMS_installation_guide_KR.pdf",
     },
     {
       title: "Hướng dẫn lắp đặt RMS Gateway v2",
       type: "PDF",
       icon: "📋",
+      downloadUrl: "/RMS_installation_guide_KR_v2.pdf",
     },
     {
       title: "MIII Diagnostics Software",
       type: "Software",
       icon: "💾",
+      downloadUrl: "/MIII_DIAGNOSTICS_SOFTWARE.pdf",
     },
   ];
+
+  const handleDownload = (doc: typeof documents[0]) => {
+    const link = document.createElement("a");
+    link.href = doc.downloadUrl;
+    link.download = doc.downloadUrl.split("/").pop() || doc.title;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
 
   return (
     <div className="bg-background">
@@ -199,9 +212,10 @@ export default function RMSSystemSection() {
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             {documents.map((doc, idx) => (
-              <div
+              <button
                 key={idx}
-                className="flex items-center gap-4 p-6 border border-border rounded-lg hover:bg-secondary/50 transition-colors cursor-pointer group"
+                onClick={() => handleDownload(doc)}
+                className="flex items-center gap-4 p-6 border border-border rounded-lg hover:bg-secondary/50 hover:border-primary/30 transition-all cursor-pointer group text-left w-full"
               >
                 <div className="text-3xl">{doc.icon}</div>
                 <div className="flex-1 min-w-0">
@@ -210,11 +224,16 @@ export default function RMSSystemSection() {
                   </h3>
                   <p className="font-sans text-sm text-gray-600">{doc.type}</p>
                 </div>
-                <Download
-                  size={20}
-                  className="text-gray-400 group-hover:text-primary transition-colors flex-shrink-0"
-                />
-              </div>
+                <div className="flex flex-col items-center gap-1">
+                  <Download
+                    size={20}
+                    className="text-gray-400 group-hover:text-primary group-hover:animate-bounce transition-colors flex-shrink-0"
+                  />
+                  <span className="font-sans text-xs text-gray-400 group-hover:text-primary transition-colors">
+                    Tải về
+                  </span>
+                </div>
+              </button>
             ))}
           </div>
         </div>

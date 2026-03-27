@@ -15,14 +15,14 @@ import { toast } from "sonner";
 
 /**
  * Contact Form Component
- * Cho phép khách hàng yêu cầu demo hoặc tư vấn
+ * Cho phép khách hàng yêu cầu tư vấn
  */
 export default function ContactForm() {
   const [formData, setFormData] = useState({
     fullName: "",
     email: "",
     phone: "",
-    requestType: "demo",
+    requestType: "consultation",
     message: "",
   });
 
@@ -69,6 +69,14 @@ export default function ContactForm() {
     return true;
   };
 
+  // Map request type values to Vietnamese labels for the email
+  const requestTypeLabels: Record<string, string> = {
+    consultation: "Tư Vấn Giải Pháp",
+    pricing: "Hỏi Về Giá Cả",
+    technical: "Hỗ Trợ Kỹ Thuật",
+    other: "Khác",
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
@@ -78,26 +86,42 @@ export default function ContactForm() {
 
     setIsSubmitting(true);
 
-    // Simulate form submission
+    // Use env variable for API URL, fallback to localhost for development
+    const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:5037";
+
     try {
-      // In a real application, you would send this to a backend API
-      // For now, we'll just simulate a delay and show a success message
-      await new Promise((resolve) => setTimeout(resolve, 1500));
-
-      console.log("Form submitted:", formData);
-
-      toast.success("Cảm ơn bạn! Chúng tôi sẽ liên hệ sớm nhất.");
-
-      // Reset form
-      setFormData({
-        fullName: "",
-        email: "",
-        phone: "",
-        requestType: "demo",
-        message: "",
+      const response = await fetch(`${apiUrl}/api/email/contact`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          fullName: formData.fullName,
+          email: formData.email,
+          phone: formData.phone,
+          requestType: requestTypeLabels[formData.requestType] || formData.requestType,
+          message: formData.message,
+        }),
       });
+
+      const data = await response.json();
+
+      if (response.ok && data?.success) {
+        toast.success("Cảm ơn bạn! Chúng tôi sẽ liên hệ sớm nhất.");
+
+        // Reset form
+        setFormData({
+          fullName: "",
+          email: "",
+          phone: "",
+          requestType: "consultation",
+          message: "",
+        });
+      } else {
+        toast.error(data?.message || "Có lỗi xảy ra. Vui lòng thử lại.");
+      }
     } catch (error) {
-      toast.error("Có lỗi xảy ra. Vui lòng thử lại.");
+      toast.error("Không thể gửi yêu cầu. Vui lòng kiểm tra kết nối mạng và thử lại.");
     } finally {
       setIsSubmitting(false);
     }
@@ -109,7 +133,7 @@ export default function ContactForm() {
         <div className="max-w-2xl mx-auto">
           <div className="mb-8">
             <h2 className="font-poppins font-bold text-3xl text-foreground mb-3">
-              Yêu Cầu Demo Hoặc Tư Vấn
+              Yêu Cầu Tư Vấn
             </h2>
             <p className="font-sans text-gray-600">
               Hãy để lại thông tin của bạn, đội ngũ OnIoT sẽ liên hệ trong vòng 24 giờ để tư vấn giải pháp phù hợp nhất.
@@ -200,7 +224,6 @@ export default function ContactForm() {
                   <SelectValue placeholder="Chọn loại yêu cầu" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="demo">Yêu Cầu Bản Demo</SelectItem>
                   <SelectItem value="consultation">Tư Vấn Giải Pháp</SelectItem>
                   <SelectItem value="pricing">Hỏi Về Giá Cả</SelectItem>
                   <SelectItem value="technical">Hỗ Trợ Kỹ Thuật</SelectItem>
@@ -221,6 +244,7 @@ export default function ContactForm() {
                 value={formData.message}
                 onChange={handleChange}
                 rows={5}
+                maxLength={500}
                 className="resize-none"
                 disabled={isSubmitting}
               />
