@@ -19,8 +19,8 @@
       "label": "Chu kỳ ghi dữ liệu"
     },
     {
-      "value": "100%",
-      "label": "Độ chính xác dữ liệu"
+      "value": "1.200 m",
+      "label": "Khoảng cách RS485 tối đa"
     }
   ],
   "highlightedFeatures": [
@@ -73,8 +73,8 @@
       "description": "Toàn bộ nhật ký hoạt động được ghi lại đầy đủ, hỗ trợ kiểm toán và tuân thủ quy định vệ sinh an toàn thực phẩm."
     },
     {
-      "title": "Hỗ trợ kỹ thuật 24/7",
-      "description": "Đội ngũ kỹ thuật OnIoT luôn sẵn sàng hỗ trợ mọi lúc, mọi nơi."
+      "title": "Hỗ trợ kỹ thuật theo cam kết",
+      "description": "Tiếp nhận sự cố trong 24 giờ, phản hồi kỹ thuật trong 72 giờ."
     }
   ],
   "coreCapabilities": [
@@ -127,7 +127,7 @@
       "specs": [
         "Chu kỳ ghi dữ liệu: Mỗi 15 phút",
         "Giám sát: Liên tục 24/7",
-        "Độ chính xác: 100% toàn vẹn dữ liệu"
+        "Dữ liệu: ghi nhật ký tự động, có lưu đệm khi mất mạng"
       ]
     },
     "eventTracking": {
