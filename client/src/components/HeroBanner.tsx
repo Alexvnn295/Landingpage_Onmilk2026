@@ -63,8 +63,8 @@ export default function HeroBanner() {
                 <p className="font-sans text-sm text-gray-600">Giám sát liên tục</p>
               </div>
               <div>
-                <p className="font-poppins font-bold text-2xl text-primary">100%</p>
-                <p className="font-sans text-sm text-gray-600">Độ chính xác</p>
+                <p className="font-poppins font-bold text-2xl text-primary">15 phút</p>
+                <p className="font-sans text-sm text-gray-600">Chu kỳ ghi dữ liệu</p>
               </div>
             </div>
           </div>

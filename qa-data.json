@@ -30,13 +30,13 @@
       "id": "q1",
       "category": "business",
       "question": "Tại sao tôi nên đầu tư vào hệ thống OnMilk thay vì kiểm tra thủ công như hiện tại?",
-      "answer": "Việc kiểm tra thủ công thường không liên tục và dễ xảy ra sai sót con người. OnMilk mang lại 3 giá trị cốt lõi:\n\n1. **Đảm bảo chất lượng sữa 100%:** Giám sát nhiệt độ 24/7, loại bỏ rủi ro sữa hỏng do sự cố thiết bị mà không biết.\n\n2. **Tiết kiệm 30% chi phí vận hành:** Nhờ tính năng hỗ trợ từ xa, bạn không cần tốn chi phí cử kỹ thuật viên đến tận nơi cho những lỗi nhỏ.\n\n3. **Minh bạch dữ liệu:** Toàn bộ lịch sử được ghi lại tự động, giúp bạn dễ dàng chứng minh chất lượng với các đơn vị thu mua hoặc cơ quan kiểm định."
+      "answer": "Việc kiểm tra thủ công thường không liên tục và dễ xảy ra sai sót con người. OnMilk mang lại 3 giá trị cốt lõi:\n\n1. **Bảo vệ chất lượng sữa:** Giám sát nhiệt độ liên tục, giúp phát hiện sớm sự cố thiết bị và giảm rủi ro sữa hỏng.\n\n2. **Tiết kiệm 30% chi phí vận hành:** Nhờ tính năng hỗ trợ từ xa, bạn không cần tốn chi phí cử kỹ thuật viên đến tận nơi cho những lỗi nhỏ.\n\n3. **Minh bạch dữ liệu:** Toàn bộ lịch sử được ghi lại tự động, giúp bạn dễ dàng chứng minh chất lượng với các đơn vị thu mua hoặc cơ quan kiểm định."
     },
     {
       "id": "q2",
       "category": "business",
       "question": "OnMilk đã được triển khai thực tế ở đâu chưa? Độ tin cậy thế nào?",
-      "answer": "OnMilk là giải pháp hàng đầu tại thị trường Hàn Quốc và Việt Nam với hơn **480 đơn vị** đã triển khai thành công. Tại Việt Nam, các đối tác lớn như **FCV (FrieslandCampina)** đã tin dùng với hơn 80 thiết bị, và **AgriRobotech** với hơn 100 thiết bị. Hệ thống đảm bảo độ chính xác dữ liệu tuyệt đối và hoạt động ổn định trong môi trường nông nghiệp khắc nghiệt."
+      "answer": "OnMilk đã được triển khai tại Hàn Quốc và Việt Nam với hơn **480 đơn vị**. Tại Việt Nam, các đối tác lớn như **FCV (FrieslandCampina)** đã tin dùng với hơn 80 thiết bị, và **AgriRobotech** với hơn 100 thiết bị. Hệ thống được thiết kế để ghi dữ liệu đầy đủ và hoạt động ổn định trong môi trường nông nghiệp."
     },
     {
       "id": "q3",
@@ -96,7 +96,7 @@
       "id": "q12",
       "category": "deployment",
       "question": "Chính sách hỗ trợ kỹ thuật sau bán hàng như thế nào?",
-      "answer": "Đội ngũ kỹ thuật của OnIoT luôn sẵn sàng hỗ trợ **24/7**. Nhờ khả năng truy cập từ xa của hệ thống, chúng tôi có thể chẩn đoán và hướng dẫn xử lý lỗi trực tuyến cho khách hàng trong phần lớn các trường hợp, giúp giảm thiểu tối đa thời gian dừng máy."
+      "answer": "NHTC tiếp nhận sự cố trong **24 giờ**, phản hồi kỹ thuật trong **72 giờ** và kiểm tra tại hiện trường trong **3 ngày làm việc** (tối đa 5 ngày với nơi xa), theo Chính sách bảo hành, bảo trì của NHTC. Nhờ khả năng truy cập từ xa của hệ thống, chúng tôi có thể chẩn đoán và hướng dẫn xử lý lỗi trực tuyến cho khách hàng trong phần lớn các trường hợp, giúp giảm thiểu tối đa thời gian dừng máy."
     }
   ]
 }
